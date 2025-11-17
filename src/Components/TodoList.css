@@ -1,0 +1,73 @@
+.todo-container {
+    max-width: 450px;
+    margin: 70px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+  }
+  
+  .title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  .input-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .todo-list {
+    padding: 0;
+    list-style: none;
+  }
+  
+  .todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f6f6f9;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    transition: 0.25s;
+  }
+  
+  .todo-item:hover {
+    background: #ececf3;
+  }
+  
+  .todo-item.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+  
+  .task-text {
+    flex: 1;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+  }
+  
+  .button-group {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .no-task {
+    text-align: center;
+    margin-top: 14px;
+    color: #777;
+  }
+  body {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
